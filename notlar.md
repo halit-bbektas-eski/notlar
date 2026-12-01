@@ -1,0 +1,3 @@
+# Notlar
+
+Kisa calisma notlari.
